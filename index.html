@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Games</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #1a1a2e;
+    --card-bg: #24243e;
+    --text: #f0f0f5;
+    --sub: #a0a0c0;
+    --accent: #6c63ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", "Hiragino Sans", "Yu Gothic", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 16px;
+  }
+  h1 {
+    margin: 0 0 32px;
+    font-size: 2rem;
+    letter-spacing: 0.05em;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 640px;
+  }
+  a.card {
+    display: block;
+    background: var(--card-bg);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 24px;
+    text-decoration: none;
+    color: var(--text);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  a.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+  }
+  .card .emoji {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 12px;
+  }
+  .card .title {
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+  .card .desc {
+    margin-top: 6px;
+    font-size: 0.9rem;
+    color: var(--sub);
+  }
+</style>
+</head>
+<body>
+  <h1>GAMES</h1>
+  <div class="grid">
+    <a class="card" href="Tetris/index.html">
+      <span class="emoji">🧱</span>
+      <span class="title">Tetris</span>
+      <span class="desc">落ちものパズル</span>
+    </a>
+    <a class="card" href="ito/index.html">
+      <span class="emoji">🔢</span>
+      <span class="title">ITO</span>
+      <span class="desc">数字を口に出さず例えで順番を当てる</span>
+    </a>
+  </div>
+</body>
+</html>
