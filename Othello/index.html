@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Othello</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <h1>OTHELLO</h1>
+  <p class="subtitle">2〜4人 / CPU対戦</p>
+
+  <div class="panel" id="setup">
+    <div class="team-config">
+      <h2><span class="disc-icon black"></span>黒チーム</h2>
+      <select id="black-mode">
+        <option value="cpu">CPU</option>
+        <option value="1" selected>1人</option>
+        <option value="2">2人</option>
+      </select>
+      <div class="name-inputs" id="black-names">
+        <input type="text" id="black-name-1" placeholder="プレイヤー名" maxlength="16">
+        <input type="text" id="black-name-2" placeholder="プレイヤー名" maxlength="16" hidden>
+      </div>
+    </div>
+
+    <div class="team-config">
+      <h2><span class="disc-icon white"></span>白チーム</h2>
+      <select id="white-mode">
+        <option value="cpu" selected>CPU</option>
+        <option value="1">1人</option>
+        <option value="2">2人</option>
+      </select>
+      <div class="name-inputs" id="white-names">
+        <input type="text" id="white-name-1" placeholder="プレイヤー名" maxlength="16" hidden>
+        <input type="text" id="white-name-2" placeholder="プレイヤー名" maxlength="16" hidden>
+      </div>
+    </div>
+
+    <button class="btn primary" id="start">対戦開始</button>
+  </div>
+
+  <div id="game" class="hidden">
+    <div class="scores">
+      <span class="score-pill">
+        <span class="disc-icon black"></span>
+        <span id="black-score">2</span>
+        <span class="names" id="black-names-label"></span>
+      </span>
+      <span class="score-pill">
+        <span class="disc-icon white"></span>
+        <span id="white-score">2</span>
+        <span class="names" id="white-names-label"></span>
+      </span>
+    </div>
+    <div id="board"></div>
+    <div class="status" id="status"></div>
+    <div class="actions">
+      <button class="btn secondary" id="restart">もう一度</button>
+      <button class="btn secondary" id="change-players">プレイヤー変更</button>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
